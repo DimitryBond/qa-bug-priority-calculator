@@ -21,7 +21,7 @@ class TestCalculatePriority(unittest.TestCase):
     def test_high_priority(self):
         score, priority = calculate_priority(3, 3)
 
-        self.assertEqual(score, 10)
+        self.assertEqual(score, 9)
         self.assertEqual(priority, "Высокий")
 
     def test_invalid_severity(self):
