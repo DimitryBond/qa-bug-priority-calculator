@@ -1,0 +1,9 @@
+title = "P5 secret scanning"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "p5-demo-only"
+description = "Synthetic token for the P5 demo"
+regex = '''P5-DEMO-ONLY-[0-9]{6}'''
